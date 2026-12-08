@@ -1,0 +1,148 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">DenClipVault</string>
+
+    <string name="notif_channel">Theo dõi clipboard</string>
+    <string name="notif_channel_desc">Thông báo gọn khi DenClipVault đang theo dõi clipboard</string>
+    <string name="notif_title">DenClipVault đang theo dõi</string>
+    <string name="notif_text">Nội dung bạn sao chép sẽ được lưu vào kho</string>
+    <string name="notif_stop">Dừng</string>
+
+    <string name="a11y_label">DenClipVault – đọc clipboard</string>
+    <string name="a11y_description">Cho phép DenClipVault đọc nội dung vừa sao chép khi app chạy nền. Android 10+ chặn đọc clipboard ngầm; trên MIUI/HyperOS đây là cách duy nhất để tự động lưu ổn định. App chỉ đọc clipboard, không đọc nội dung màn hình.</string>
+
+    <string name="count_saved">%1$d mục đã lưu</string>
+    <string name="count_filtered">%1$d / %2$d mục</string>
+    <string name="search_hint">Tìm kiếm…</string>
+    <string name="settings_glyph">⚙</string>
+    <string name="sort_glyph">⇅</string>
+    <string name="more_glyph">⋮</string>
+    <string name="add_glyph">+</string>
+
+    <string name="chip_all">Tất cả (%1$d)</string>
+    <string name="chip_folder_count">%1$s (%2$d)</string>
+    <string name="chip_new_folder">+ Thư mục</string>
+    <string name="type_any">Mọi loại</string>
+    <string name="type_text">Văn bản</string>
+    <string name="type_link">Liên kết</string>
+    <string name="type_email">Email</string>
+    <string name="type_phone">Điện thoại</string>
+    <string name="type_otp">Mã OTP</string>
+    <string name="type_code">Mã code</string>
+
+    <string name="empty_title">Kho đang trống</string>
+    <string name="empty_body">Sao chép nội dung ở ứng dụng khác, hoặc nhấn + để thêm vào đây.</string>
+    <string name="empty_no_match">Không có mục nào khớp. Thử từ khóa khác hoặc bỏ bộ lọc.</string>
+    <string name="more_items">Còn %1$d mục nữa — dùng tìm kiếm để thu hẹp danh sách.</string>
+
+    <string name="btn_copy">Copy</string>
+    <string name="menu_options">Tùy chọn</string>
+    <string name="card_meta">%1$s · %2$d ký tự</string>
+    <string name="card_pinned">Đã ghim</string>
+
+    <string name="menu_pin">Ghim lên đầu</string>
+    <string name="menu_unpin">Bỏ ghim</string>
+    <string name="menu_edit">Chỉnh sửa</string>
+    <string name="menu_move">Chuyển thư mục</string>
+    <string name="menu_copy_text">Sao chép nội dung</string>
+    <string name="menu_delete">Xóa</string>
+
+    <string name="undo_deleted">Đã xóa một mục</string>
+    <string name="undo_action">HOÀN TÁC</string>
+    <string name="onboarding">Kho copy</string>
+    <string name="clip_label">DenClipVault</string>
+
+    <string name="editor_new">Lưu nhanh</string>
+    <string name="editor_edit">Chỉnh sửa mục</string>
+    <string name="editor_hint">Dán hoặc nhập nội dung…</string>
+    <string name="editor_paste">Dán từ clipboard</string>
+    <string name="clipboard_unreadable">Không đọc được clipboard lúc này</string>
+    <string name="content_empty">Nội dung không được để trống</string>
+    <string name="clipboard_empty">Clipboard không có nội dung văn bản</string>
+    <string name="label_folder">Thư mục</string>
+    <string name="folder_none">Không thư mục</string>
+
+    <string name="action_save">Lưu</string>
+    <string name="action_cancel">Hủy</string>
+    <string name="action_close">Đóng</string>
+    <string name="action_delete">Xóa</string>
+    <string name="action_create">Tạo</string>
+
+    <string name="folders_title">Thư mục</string>
+    <string name="folder_add">+ Thêm thư mục</string>
+    <string name="folder_default_tag">mặc định</string>
+    <string name="folder_rename">Đổi tên</string>
+    <string name="folder_set_default">Đặt làm mặc định</string>
+    <string name="folder_delete">Xóa thư mục</string>
+    <string name="folder_new_title">Thư mục mới</string>
+    <string name="folder_name_hint">Tên thư mục</string>
+    <string name="folder_rename_title">Đổi tên thư mục</string>
+    <string name="move_title">Chuyển thư mục</string>
+
+    <string name="folder_default_name">Mặc định</string>
+    <string name="folder_work_name">Công việc</string>
+    <string name="folder_links_name">Liên kết</string>
+    <string name="folder_otp_name">Mã OTP</string>
+    <string name="folder_notes_name">Ghi chú</string>
+
+    <string name="msg_folder_name_empty">Tên thư mục không được để trống</string>
+    <string name="msg_folder_exists">Thư mục "%1$s" đã tồn tại</string>
+    <string name="msg_folder_default_nodelete">Không thể xóa thư mục mặc định</string>
+    <string name="msg_folder_renamed">Đã đổi tên thư mục</string>
+    <string name="msg_folder_default_set">Nội dung tự động sẽ vào "%1$s"</string>
+    <string name="msg_copied">Đã sao chép</string>
+    <string name="msg_copy_failed">Không sao chép được</string>
+    <string name="msg_deleted">Đã xóa mục</string>
+    <string name="msg_monitor_on">Đã bật chạy nền</string>
+    <string name="msg_monitor_off">Đã tắt chạy nền</string>
+    <string name="msg_monitor_failed">Không bật được chế độ nền, thử lại sau</string>
+    <string name="msg_a11y_failed">Không mở được cài đặt trợ năng</string>
+    <string name="msg_app_settings_failed">Không mở được cài đặt ứng dụng</string>
+
+    <string name="settings_title">Cài đặt &amp; quyền</string>
+    <string name="settings_auto">Tự động lưu khi sao chép</string>
+    <string name="settings_monitor">Chạy nền (thông báo gọn)</string>
+    <string name="settings_a11y_on">Trợ năng: đang bật ✓</string>
+    <string name="settings_a11y_off">Trợ năng: đang tắt — bật để lưu nội dung copy từ app khác (Android 10+)</string>
+    <string name="settings_a11y_button">Mở cài đặt trợ năng</string>
+    <string name="settings_app_button">Quyền ứng dụng / Tự khởi chạy</string>
+    <string name="settings_hint">Android 10 trở lên chặn đọc clipboard ngầm. Trên MIUI/HyperOS hãy bật trợ năng, Autostart và tắt tối ưu pin cho DenClipVault.</string>
+    <string name="settings_clear">Xóa toàn bộ lịch sử</string>
+    <string name="settings_demo">Thêm 30 mục mẫu</string>
+    <string name="demo_added">Đã thêm %1$d mục mẫu</string>
+    <string name="demo_item">Ghi chú mẫu #%1$d — dán từ chat, mail hoặc một trang web</string>
+
+    <string name="clear_title">Xóa toàn bộ lịch sử?</string>
+    <string name="clear_message">Các mục đã ghim cũng sẽ bị xóa. Thư mục được giữ lại.</string>
+
+    <string name="sort_newest">Mới nhất</string>
+    <string name="sort_oldest">Cũ nhất</string>
+    <string name="sort_az">A → Z</string>
+
+    <!-- settings components -->
+    <string name="settings_section_capture">Thu thập</string>
+    <string name="settings_auto_sub">Nội dung mới tự động vào kho</string>
+    <string name="settings_monitor_sub">Đọc clipboard liên tục với một thông báo gọn</string>
+    <string name="settings_section_permissions">Quyền</string>
+    <string name="settings_a11y_title">Dịch vụ trợ năng</string>
+    <string name="settings_a11y_on_short">Đang bật</string>
+    <string name="settings_a11y_off_short">Đang tắt</string>
+    <string name="settings_app_sub">Tự khởi chạy, pin, thông báo</string>
+    <string name="settings_section_language">Ngôn ngữ</string>
+    <string name="settings_language_hint">Áp dụng cho toàn app, kể cả thư mục tự động.</string>
+    <string name="settings_section_data">Dữ liệu</string>
+    <string name="settings_demo_sub">Thêm dữ liệu để thử cuộn và tìm kiếm</string>
+    <string name="settings_clear_sub">Xóa mọi mục, giữ lại thư mục</string>
+    <string name="folder_manager_hint">Chạm vào thư mục để đổi tên, đặt làm mặc định cho nội dung mới hoặc xóa. Tên do bạn tự đặt.</string>
+    <plurals name="folder_items_count">
+        <item quantity="one">%1$d mục</item>
+        <item quantity="other">%1$d mục</item>
+    </plurals>
+    <string name="folder_name_note">Tên tùy ý, ví dụ Hóa đơn, Khách hàng hay Trường học.</string>
+
+    <!-- save dialog folder -->
+    <string name="editor_folder_pick">Chọn thư mục</string>
+
+    <string name="editor_new_folder">Thư mục</string>
+    <string name="editor_new_folder_hint">Hoặc nhập tên thư mục mới — để trống là không thêm</string>
+</resources>

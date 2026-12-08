@@ -1,0 +1,162 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">DenClipVault</string>
+
+    <!-- background monitor -->
+    <string name="notif_channel">Clipboard monitor</string>
+    <string name="notif_channel_desc">Quiet notification while DenClipVault watches the clipboard</string>
+    <string name="notif_title">DenClipVault is watching</string>
+    <string name="notif_text">What you copy is saved to your vault</string>
+    <string name="notif_stop">Stop</string>
+
+    <string name="a11y_label">DenClipVault – read clipboard</string>
+    <string name="a11y_description">Lets DenClipVault read what you just copied while it runs in the background. Android 10+ blocks background clipboard reads; on MIUI/HyperOS this is the only reliable way to save copies automatically. The app only reads the clipboard, never the screen.</string>
+
+    <!-- list header -->
+    <string name="count_saved">%1$d saved</string>
+    <string name="count_filtered">%1$d / %2$d items</string>
+    <string name="search_hint">Search…</string>
+    <string name="settings_glyph">⚙</string>
+    <string name="sort_glyph">⇅</string>
+    <string name="more_glyph">⋮</string>
+    <string name="add_glyph">+</string>
+
+    <!-- filters -->
+    <string name="chip_all">All (%1$d)</string>
+    <string name="chip_folder_count">%1$s (%2$d)</string>
+    <string name="chip_new_folder">+ Folder</string>
+    <string name="type_any">All types</string>
+    <string name="type_text">Text</string>
+    <string name="type_link">Link</string>
+    <string name="type_email">Email</string>
+    <string name="type_phone">Phone</string>
+    <string name="type_otp">OTP code</string>
+    <string name="type_code">Code</string>
+
+    <!-- empty states -->
+    <string name="empty_title">Your vault is empty</string>
+    <string name="empty_body">Copy something in another app, or tap + to add it here.</string>
+    <string name="empty_no_match">Nothing matches. Try another keyword or clear the filter.</string>
+    <string name="more_items">%1$d more items — use search to narrow the list down.</string>
+
+    <!-- card -->
+    <string name="btn_copy">Copy</string>
+    <string name="menu_options">Options</string>
+    <string name="card_meta">%1$s · %2$d chars</string>
+    <string name="card_pinned">Pinned</string>
+
+    <!-- item menu -->
+    <string name="menu_pin">Pin to top</string>
+    <string name="menu_unpin">Unpin</string>
+    <string name="menu_edit">Edit</string>
+    <string name="menu_move">Move to folder</string>
+    <string name="menu_copy_text">Copy text</string>
+    <string name="menu_delete">Delete</string>
+
+    <!-- undo -->
+    <string name="undo_deleted">Item deleted</string>
+    <string name="undo_action">UNDO</string>
+    <string name="onboarding">Vault copy</string>
+    <string name="clip_label">DenClipVault</string>
+
+    <!-- editor -->
+    <string name="editor_new">Quick save</string>
+    <string name="editor_edit">Edit item</string>
+    <string name="editor_hint">Paste or type content…</string>
+    <string name="editor_paste">Paste from clipboard</string>
+    <string name="clipboard_unreadable">Cannot read the clipboard right now</string>
+    <string name="content_empty">Content cannot be empty</string>
+    <string name="clipboard_empty">The clipboard has no text</string>
+    <string name="label_folder">Folder</string>
+    <string name="folder_none">No folder</string>
+
+    <!-- generic buttons -->
+    <string name="action_save">Save</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_close">Close</string>
+    <string name="action_delete">Delete</string>
+    <string name="action_create">Create</string>
+
+    <!-- folders -->
+    <string name="folders_title">Folders</string>
+    <string name="folder_add">+ New folder</string>
+    <string name="folder_default_tag">default</string>
+    <string name="folder_rename">Rename</string>
+    <string name="folder_set_default">Set as default</string>
+    <string name="folder_delete">Delete folder</string>
+    <string name="folder_new_title">New folder</string>
+    <string name="folder_name_hint">Folder name</string>
+    <string name="folder_rename_title">Rename folder</string>
+    <string name="move_title">Move to folder</string>
+
+    <!-- seeded folders -->
+    <string name="folder_default_name">Default</string>
+    <string name="folder_work_name">Work</string>
+    <string name="folder_links_name">Links</string>
+    <string name="folder_otp_name">OTP codes</string>
+    <string name="folder_notes_name">Notes</string>
+
+    <!-- messages -->
+    <string name="msg_folder_name_empty">Folder name cannot be empty</string>
+    <string name="msg_folder_exists">Folder "%1$s" already exists</string>
+    <string name="msg_folder_default_nodelete">The default folder cannot be deleted</string>
+    <string name="msg_folder_renamed">Folder renamed</string>
+    <string name="msg_folder_default_set">New captures go to "%1$s"</string>
+    <string name="msg_copied">Copied</string>
+    <string name="msg_copy_failed">Could not copy</string>
+    <string name="msg_deleted">Item deleted</string>
+    <string name="msg_monitor_on">Background monitor is on</string>
+    <string name="msg_monitor_off">Background monitor is off</string>
+    <string name="msg_monitor_failed">Could not start the monitor, try again</string>
+    <string name="msg_a11y_failed">Could not open accessibility settings</string>
+    <string name="msg_app_settings_failed">Could not open app settings</string>
+
+    <!-- settings -->
+    <string name="settings_title">Settings &amp; permissions</string>
+    <string name="settings_auto">Save automatically when copying</string>
+    <string name="settings_monitor">Background monitor (quiet notification)</string>
+    <string name="settings_a11y_on">Accessibility service: on ✓</string>
+    <string name="settings_a11y_off">Accessibility service: off — turn it on to keep saving copies made in other apps (Android 10+)</string>
+    <string name="settings_a11y_button">Open accessibility settings</string>
+    <string name="settings_app_button">App permissions / Autostart</string>
+    <string name="settings_hint">Android 10+ blocks background clipboard reads. On MIUI/HyperOS also turn on Autostart and remove DenClipVault from battery optimisation.</string>
+    <string name="settings_clear">Clear all history</string>
+    <string name="settings_demo">Add 30 sample items</string>
+    <string name="demo_added">Added %1$d sample items</string>
+    <string name="demo_item">Sample note #%1$d — pasted from a chat, a mail or a page</string>
+
+    <string name="clear_title">Clear all history?</string>
+    <string name="clear_message">Pinned items are removed too. Folders are kept.</string>
+
+    <!-- sorting -->
+    <string name="sort_newest">Newest first</string>
+    <string name="sort_oldest">Oldest first</string>
+    <string name="sort_az">A → Z</string>
+
+    <!-- settings components -->
+    <string name="settings_section_capture">Capture</string>
+    <string name="settings_auto_sub">New copies land in your vault automatically</string>
+    <string name="settings_monitor_sub">Keeps reading the clipboard with a quiet notification</string>
+    <string name="settings_section_permissions">Permissions</string>
+    <string name="settings_a11y_title">Accessibility service</string>
+    <string name="settings_a11y_on_short">On</string>
+    <string name="settings_a11y_off_short">Off</string>
+    <string name="settings_app_sub">Autostart, battery, notifications</string>
+    <string name="settings_section_language">Language</string>
+    <string name="settings_language_hint">Applies to the whole app; capture folders follow it too.</string>
+    <string name="settings_section_data">Data</string>
+    <string name="settings_demo_sub">Fill the list to try scrolling and search</string>
+    <string name="settings_clear_sub">Deletes every item, keeps your folders</string>
+    <string name="folder_manager_hint">Tap a folder to rename it, make it the default for new copies, or delete it. Names are yours to choose.</string>
+    <plurals name="folder_items_count">
+        <item quantity="one">%1$d item</item>
+        <item quantity="other">%1$d items</item>
+    </plurals>
+    <string name="folder_name_note">Any name you like, for example Receipts, Clients or School.</string>
+
+    <!-- save dialog folder -->
+    <string name="editor_folder_pick">Choose folder</string>
+
+    <string name="editor_new_folder">Folder</string>
+    <string name="editor_new_folder_hint">Or type a new folder name — leave empty for no folder</string>
+</resources>
